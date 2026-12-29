@@ -7,6 +7,7 @@
 - 📫 To reach me: mka1905murat@gmail.com
 - 😄 Pronouns: i do not use pronouns. im a man im a he
 - ⚡ Fun fact: cats are bests fr
+- (2 Years after I'm checking ts looks so ai LOL)
 
 <!---
 MuratRemmie/MuratRemmie is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
